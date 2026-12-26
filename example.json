@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "id": "review",
+      "role": "review",
+      "depends_on": [
+        "plan",
+        "analyze"
+      ]
+    },
+    {
+      "id": "plan",
+      "role": "plan",
+      "text": "Clarify goals\nAnalyze source text\nReview evidence"
+    },
+    {
+      "id": "analyze",
+      "role": "analyze",
+      "depends_on": [
+        "plan"
+      ]
+    }
+  ]
+}
