@@ -48,3 +48,9 @@ CI runs on Python 3.11 and 3.12 without provider calls.
 
 - a nicer run-history page
 - one more worker agent example
+
+## Verified offline walkthrough
+
+This image is a formatted capture of actual local command output. At this revision, **9 tests pass**. Running the example prints a genuine dependency-safe execution order: plan, analyze, review. Roles are deterministic local text functions. No LLM agents, human authorization, durable checkpoints, SQLite database or hosted scheduler are implemented in this core.
+
+![Actual workflow execution report with dependency-safe task order](docs/media/execution-order.jpg)
