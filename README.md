@@ -2,9 +2,9 @@
 
 # 🤖 Multi-Agent Workflow System
 
-**Supervisor + workers · validated tools · human approval · checkpointing — 28 tests passing, fully offline**
+**Dependency graph · deterministic local workers · bounded retries · execution report — 9 tests passing, fully offline**
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![Multi-Agent](https://img.shields.io/badge/Multi-Agent-111827?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge) ![28 tests](https://img.shields.io/badge/28%20tests-111827?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![Multi-Agent](https://img.shields.io/badge/Multi-Agent-111827?style=for-the-badge) ![Local workflow](https://img.shields.io/badge/Local%20workflow-111827?style=for-the-badge) ![9 tests](https://img.shields.io/badge/9%20tests-111827?style=for-the-badge)
 
 </div>
 
@@ -46,7 +46,7 @@ CI runs on Python 3.11 and 3.12 without provider calls.
 
 ## Next things I want to try
 
-- a nicer run-history page
+- a persistent run-history page and a real human-approval/checkpoint mechanism as future work
 - one more worker agent example
 
 ## Verified offline walkthrough
